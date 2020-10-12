@@ -17,5 +17,5 @@ If you want to stop the music, just open Windows Media Player and 'cross' (kill)
 
 Your software of preference should have the option of adding a text source where it can 'read from a text file'.
 
-1. In Your Livestreaming Software, check the 'read from a text file' option and input the <path of the working directory>/nowPlaying.txt (eg. **__C:__/__Music__/nowPlaying.txt**
+1. In Your Livestreaming Software, check the 'read from a text file' option and input the \<path of the working directory\>/nowPlaying.txt (eg. **__C:__/__Music__/nowPlaying.txt**
 2. Execute ExternalCall.bat and enjoy!
