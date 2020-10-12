@@ -1,6 +1,6 @@
 1. Download The Latest Stable Release of StreamPlay. As Of Now, it is v9.1.1-beta.
 2. Place Both Files Inside Of The Same Directory (for eg. both are in desktop). This will be referred to as 'working directory'
-3. Inside of VbsMaker.bat, change the execPath and execPathSlashed variables to the path of the folder where the music is. The execPath variable should have '/' (Slashes) and execPathSlashed should have '\' (Backslashes) Between Directories
+3. Inside of VbsMaker.bat, change the **execPath** and **execPathSlashed** variables to the path of the folder where the music is. The **execPath** variable should have '/' (_**Slashes**_) and **execPathSlashed** should have '\' (_**Backslashes**_) Between Directories
 4. Run ExternalCall.bat And Enjoy!
 
 ### Important
